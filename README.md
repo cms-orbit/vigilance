@@ -13,7 +13,7 @@ Vigilance는 Laravel 프로젝트에 설치되어 시스템 상태를 수집하�
 
 ## 요구사항
 
-- PHP 8.0 ~ 8.5 (`>=8.0 <8.6`)
+- PHP 8.0 ~ 8.6 (`>=8.0 <8.7`)
 - Laravel 9.0 이상 (Laravel 9, 10, 11, 12, 13 지원)
 - Guzzle HTTP Client 7.0 이상
 
@@ -21,7 +21,7 @@ Vigilance는 Laravel 프로젝트에 설치되어 시스템 상태를 수집하�
 
 | Laravel 버전 | PHP 버전 | Vigilance 지원 |
 |-------------|---------|---------------|
-| Laravel 13  | PHP 8.3 - 8.5 | ✅ 지원 |
+| Laravel 13  | PHP 8.3 - 8.6 | ✅ 지원 |
 | Laravel 12  | PHP 8.2 - 8.5 | ✅ 지원 |
 | Laravel 11  | PHP 8.2 - 8.4 | ✅ 지원 |
 | Laravel 10  | PHP 8.1 - 8.3 | ✅ 지원 |
