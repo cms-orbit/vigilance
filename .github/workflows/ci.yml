@@ -34,4 +34,5 @@ jobs:
         run: composer check-platform-reqs
 
       - name: Load the service provider
-        run: php -r "require 'vendor/autoload.php'; exit(class_exists(\CmsOrbit\Vigilance\VigilanceServiceProvider::class) ? 0 : 1);"
+        run: |
+          php -r "require 'vendor/autoload.php'; exit(class_exists(\CmsOrbit\Vigilance\VigilanceServiceProvider::class) ? 0 : 1);"
