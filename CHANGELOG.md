@@ -5,6 +5,12 @@
 형식은 [Keep a Changelog](https://keepachangelog.com/ko/1.0.0/)를 따르며,
 이 프로젝트는 [Semantic Versioning](https://semver.org/lang/ko/)를 준수합니다.
 
+## [1.3.1] - 2026-12-31
+
+### Changed
+- PHP 8.6 호환 범위 추가 (PHP >=8.0 <8.7).
+- PHP 8.6 네이티브 Composer 플랫폼 검증 및 서비스 프로바이더 로딩 검증.
+
 ## [1.3.0] - 2026-06-26
 
 ### Added
